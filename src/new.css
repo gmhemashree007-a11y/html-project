@@ -1,0 +1,90 @@
+
+/* Product Section */
+section {
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Product Cards */
+section div {
+    background-color: #f8f8f8;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* Product Images */
+section div img {
+    width: 150px;
+    height: 140px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* Add Button */
+section div button {
+    background-color: white;
+    color: #6c1bb1;
+    border: 1px solid #6c1bb1;
+    border-radius: 8px;
+    padding: 8px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Button Hover */
+section div button:hover {
+    background-color: #6c1bb1;
+    color: white;
+}
+
+/* Product Name */
+section div h4 {
+    font-size: 17px;
+    color: #333;
+    margin: 12px 0 8px;
+    text-transform: capitalize;
+}
+
+/* Product Weight */
+section div p {
+    font-size: 14px;
+    color: #777;
+    margin: 5px 0;
+}
+
+/* Card Hover */
+section div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* Tablet View */
+@media (max-width: 768px) {
+    section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile View */
+@media (max-width: 480px) {
+    section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    section div img {
+        width: 100px;
+        height: 100px;
+    }
+}
